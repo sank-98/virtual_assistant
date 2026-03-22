@@ -1,2 +1,2 @@
 # virtual-assistant
-<a href="https://niteshuday.github.io/virtual-assistant" target="_blank" >Click here to see demo</a>
+<a href="https://sank-98.github.io/virtual_assistant" target="_blank" >Click here to see demo</a>
